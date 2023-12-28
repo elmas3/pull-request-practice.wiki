@@ -165,7 +165,7 @@ GitHub上に、公開鍵を登録できました！
 
 ![image](https://github.com/elmas3/pull-request-practice/assets/188741/1bf82ea4-e78a-4d1c-a9d0-ec26dd64baec)
 
-## ターミナルから接続確認をしてみよう
+### ターミナルから接続確認をしてみよう
 
 いよいよ、SSH接続の準備が整いました。
 次のコマンドで、自分のパソコンから GitHub に接続してみましょう。
@@ -194,7 +194,7 @@ github.com ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOMqqnkVzrm0SdG6UOoqKLsabgH5C9okW
 Hi （あなたのGitHub ID）! You've successfully authenticated, but GitHub does not provide shell access.
 ```
 
-## エラーになったら
+### エラーになったら
 
 ・「Permission denied (publickey).」と表示された場合
 
