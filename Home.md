@@ -19,7 +19,7 @@ WindowsとMacで操作方法が異なるぞ。
 
 ## Windows版
 
-Windows版は準備中です。Mac版を参考にしてください。
+Windows版は準備中です。申し訳ありませんがしばらくお待ちください。
 
 ## Mac版
 
