@@ -19,7 +19,9 @@ WindowsとMacで操作方法が異なるぞ。
 
 ## Windows版
 
-Windows版は準備中です。申し訳ありませんがしばらくお待ちください。
+Windows版の解説は準備中です。申し訳ありませんが、GitHub公式の記事をご確認ください。
+
+https://docs.github.com/ja/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent
 
 ## Mac版
 
@@ -129,7 +131,7 @@ $ ls ~/.ssh
 $ ssh-add ~/.ssh/id_ed25519
 ```
 
-### 公開鍵をGitHubに登録しよう
+### 公開鍵をクリップボードにコピーする
 
 まず、次のコマンドで公開鍵をコピーします。
 
@@ -142,6 +144,8 @@ $ pbcopy < ~/.ssh/id_ed25519.pub
 わかばちゃん：じゃあ、マウスでコピー & ペーストして……
 
 魔王教授：ストップ！　手でコピーすると、いらないスペースが混じってしまったり、1文字コピーし忘れたりしてしまうかもしれないぞ。確実なのは pbcopy コマンドでコピーする方法だ。
+
+## 公開鍵をGitHubに登録しよう
 
 
 ブラウザでGithubを開きます。右上の自分のアイコンをクリックし「Settings」→「SSH and GPG keys」を開きます。 https://github.com/settings/keys 
