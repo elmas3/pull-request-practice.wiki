@@ -144,7 +144,7 @@ $ pbcopy < ~/.ssh/id_ed25519.pub
 魔王教授：ストップ！　手でコピーすると、いらないスペースが混じってしまったり、1文字コピーし忘れたりしてしまうかもしれないぞ。確実なのは pbcopy コマンドでコピーする方法だ。
 
 
-ブラウザでGithubを開きます。右上の自分のアイコンをクリックし「Settings①」→「SSH and GPG keys②」を開きます。 [https://github.com/settings/keys](https://github.com/settings/keys)
+ブラウザでGithubを開きます。右上の自分のアイコンをクリックし「Settings」→「SSH and GPG keys」を開きます。 https://github.com/settings/keys 
 
 ![image](https://github.com/elmas3/pull-request-practice/assets/188741/d31ba341-5048-48c5-a985-23a299c21f22)
 
